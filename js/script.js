@@ -22,6 +22,7 @@ const translation = {
       "user experience | design thinking | user interface | visual design | design systems | figma",
     trainG: "training",
     // titleEx: "AI foundations for everyone",
+    txtEx2: "advanced features",
     txtEx: "use spreadsheets to record, analyze, and control data",
     titleWeb: "build responsive real-world websites",
     workX: "work experience_ ",
@@ -88,6 +89,7 @@ const translation = {
       "experiência do utilizador | design thinking | interface do utilizador | design visual | design systems | figma",
     trainG: "formação",
     // titleEx: "AI foundations for everyone",
+    txtEx2: "funcionalidades avançadas",
     txtEx:
       "utilização de folhas de cálculo para registar, analisar e controlar dados",
     titleWeb:
