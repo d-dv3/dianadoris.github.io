@@ -63,6 +63,8 @@ const translation = {
     febMar: "feb. 2020 - mar. 2023",
     janFeb: "jan. 2018 - feb. 2020",
     present: "2012 - present",
+    onGoing: "nov. 2026 (ongoing)",
+    decFeb: "dec. 2018 - feb. 2020",
   },
   pt: {
     // mainSentence: "Olá, sou uma desenvolvedora web estagiária!",
@@ -133,6 +135,8 @@ const translation = {
     apr: "out. 2026",
     febMar: "fev. 2020 - mar. 2023",
     janFeb: "jan. 2018 - fev. 2020",
+    onGoing: "nov. 2026 (a decorrer)",
+    decFeb: "dez. 2018 - fev. 2020",
     // present: "present - 2012",
   },
 };
