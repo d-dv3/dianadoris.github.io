@@ -135,7 +135,7 @@ hr {
   font-family: afacad;
   font-size: 56px;
   text-align: center;
-  text-shadow: -2px 2px rgb(0, 11, 13);
+  text-shadow: -2px 2px #000b0d;
   color: #ef5b2b;
 }
 .saveSpot {
